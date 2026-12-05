@@ -190,7 +190,7 @@ export const stack_layers: ReadonlyArray<StackLayer> = [
 			{
 				name: 'mdz',
 				tagline:
-					'strict markdown dialect built for streaming, web authoring, docs, and untrusted content',
+					'small and strict markdown dialect built for streaming, web authoring, docs, and untrusted content',
 				languages: ['ts'],
 				status: 'ready',
 				site: 'https://mdz.fuz.dev/',
