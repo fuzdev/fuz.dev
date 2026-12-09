@@ -30,10 +30,10 @@
 				performance on the table
 			</a>. I also wanted a best-effort Rust twin. The results have validated the effort for me -
 			fuz_schema's <a href="https://schema.fuz.dev/">performance</a> is near or better than popular
-			libraries in the measured categories (compiled vs AOT vs the default interpreted, comparing
-			like-for-like, with an asterisk on failed validations that don't read issues, and ahead of
-			Valibot across the board), and it's licensed 0BSD, effectively public domain, so the learnings
-			can be taken without attribution.
+			libraries in the measured categories (comparing like-for-like interpreted/compiled/AOT, with
+			an asterisk on failed validations that don't read issues), and ahead of Valibot across the
+			board. It's licensed 0BSD, effectively public domain, so the learnings can be taken without
+			attribution.
 		</p>
 		<p>
 			The title of this post gives credit where it's due. I've been developing the
