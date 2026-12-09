@@ -80,6 +80,8 @@ export interface StackPiece {
 	repo: string;
 	/** Docs or project site, when one exists; the name links here, else to `repo`. */
 	site?: string;
+	/** Intro post, when the piece has one, linked after the tagline. */
+	post?: string;
 }
 
 export interface StackLayer {
@@ -315,7 +317,8 @@ export const stack_layers: ReadonlyArray<StackLayer> = [
 				languages: ['ts', 'rust'],
 				status: 'ready',
 				site: 'https://schema.fuz.dev/',
-				repo: github('fuz_schema')
+				repo: github('fuz_schema'),
+				post: 'https://www.fuz.dev/blog/2-claude-and-i-pushed-valibots-design-further-on-size-startup-memory-and-speed-with-fuz-schema'
 			},
 			{
 				name: 'blake3',

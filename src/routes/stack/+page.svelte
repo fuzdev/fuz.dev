@@ -50,11 +50,18 @@
 		</div>
 		<p class="piece-tagline text_80">
 			{piece.tagline}
-			{#if piece.site}
+			{#if piece.site || piece.post}
 				<small class="text_50">
-					·
-					<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -->
-					<a href={piece.repo} rel="noopener">repo</a>
+					{#if piece.site}
+						·
+						<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -->
+						<a href={piece.repo} rel="noopener">repo</a>
+					{/if}
+					{#if piece.post}
+						·
+						<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -->
+						<a href={piece.post}>intro post</a>
+					{/if}
 				</small>
 			{/if}
 		</p>
