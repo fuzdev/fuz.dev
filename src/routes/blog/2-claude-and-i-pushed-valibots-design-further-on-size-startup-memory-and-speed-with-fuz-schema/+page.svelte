@@ -23,9 +23,9 @@
 			data, in the lineage of <a href="https://valibot.dev/">Valibot</a>,
 			<a href="https://zod.dev/">Zod</a>,
 			<a href="https://sinclairzx81.github.io/typebox/">TypeBox</a>, and others, that's designed for
-			optimal performance characteristics across the board - speed and size, as well as startup time
-			and memory usage. I started the project because I liked Valibot's tree-shakeable design, where
-			your bundle includes only what you use, but my impression was that Valibot was leaving some
+			optimal performance characteristics - speed and size, as well as startup time and memory
+			usage. I started the project because I liked Valibot's tree-shakeable design, where your
+			bundle includes only what you use, but my impression was that Valibot was leaving some
 			<a href="https://github.com/fuzdev/fuz_schema#whats-different-from-valibot">
 				performance on the table
 			</a>. I also wanted a best-effort Rust twin. The results have validated the effort for me -
