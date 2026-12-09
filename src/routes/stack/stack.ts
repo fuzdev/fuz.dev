@@ -93,17 +93,9 @@ const github = (repo: string): string => `https://github.com/fuzdev/${repo}`;
 /** The Fuz stack by role, top down: what you make, then what it's made of. */
 export const stack_layers: ReadonlyArray<StackLayer> = [
 	{
-		name: 'apps and sites',
-		blurb: 'What gets built on the stack, starting with the template and the apps Fuz runs itself.',
+		name: 'apps',
+		blurb: 'Apps built on the stack for anyone to run, not only developers.',
 		pieces: [
-			{
-				name: 'fuz_template',
-				tagline: 'starter template for SvelteKit web apps, Rust native tools, or both',
-				languages: ['ts', 'svelte', 'rust'],
-				status: 'ready',
-				site: 'https://template.fuz.dev/',
-				repo: github('fuz_template')
-			},
 			{
 				name: 'cord',
 				tagline: 'self-hosted voice, video, chat, and forums for connection with your people',
@@ -111,7 +103,14 @@ export const stack_layers: ReadonlyArray<StackLayer> = [
 				status: 'early',
 				site: 'https://cord.fuz.dev/',
 				repo: github('cord')
-			},
+			}
+		]
+	},
+	{
+		name: 'dev apps',
+		blurb:
+			'Apps for people who build software: a garage for power users and devs with its native window host, and a forge for self-hosting git repos, releases, and files.',
+		pieces: [
 			{
 				name: 'zzz',
 				tagline: 'software garage for power users and devs',
@@ -138,8 +137,15 @@ export const stack_layers: ReadonlyArray<StackLayer> = [
 	{
 		name: 'fullstack',
 		blurb:
-			'A backend in TypeScript or Rust or both, sharing one server pattern for auth, sessions, database, and APIs and one data model of cells, facts, and actions, with SvelteKit in front and deploys local-first or to the cloud.',
+			'A backend in TypeScript or Rust or both, sharing one server pattern for auth, sessions, database, and APIs and one data model of cells, facts, and actions, with SvelteKit in front, deploys local-first or to the cloud, and a template to start from.',
 		pieces: [
+			{
+				name: 'fuz',
+				tagline: "the fuz CLI, fuzd daemon, and the Rust crates beneath the stack's servers",
+				languages: ['rust'],
+				status: 'early',
+				repo: github('fuz')
+			},
 			{
 				name: 'fuz_app',
 				tagline:
@@ -150,11 +156,12 @@ export const stack_layers: ReadonlyArray<StackLayer> = [
 				repo: github('fuz_app')
 			},
 			{
-				name: 'fuz',
-				tagline: "the fuz CLI, fuzd daemon, and the Rust crates beneath the stack's servers",
-				languages: ['rust'],
-				status: 'early',
-				repo: github('fuz')
+				name: 'fuz_template',
+				tagline: 'starter template for SvelteKit web apps, Rust native tools, or both',
+				languages: ['ts', 'svelte', 'rust'],
+				status: 'ready',
+				site: 'https://template.fuz.dev/',
+				repo: github('fuz_template')
 			}
 		]
 	},
@@ -213,7 +220,7 @@ export const stack_layers: ReadonlyArray<StackLayer> = [
 		pieces: [
 			{
 				name: 'gro',
-				tagline: 'task runner, codegen, and checks for web projects, becoming its own V8 runtime',
+				tagline: 'security-first JS runtime and toolchain on V8',
 				languages: ['ts', 'rust'],
 				status: 'experimental',
 				repo: github('gro')
@@ -267,6 +274,29 @@ export const stack_layers: ReadonlyArray<StackLayer> = [
 		]
 	},
 	{
+		name: 'native and data',
+		blurb:
+			"System tools in Rust: set up and deploy to Linux machines, and an embeddable Postgres-compatible engine that makes tests fast today and aims to go places the elephant can't fit.",
+		pieces: [
+			{
+				name: 'zap',
+				tagline:
+					'convergent machine-state management: set up and ship to Linux machines from TypeScript',
+				languages: ['ts', 'rust'],
+				status: 'early',
+				site: 'https://zap.fuz.dev/',
+				repo: github('zap')
+			},
+			{
+				name: 'pglet',
+				tagline: 'small embeddable Postgres-compatible engine, native and WASM',
+				languages: ['rust'],
+				status: 'early',
+				repo: github('pglet')
+			}
+		]
+	},
+	{
 		name: 'utilities',
 		blurb: 'Small building blocks: helpers JS lacks, types, async, schemas, and hashing.',
 		pieces: [
@@ -293,29 +323,6 @@ export const stack_layers: ReadonlyArray<StackLayer> = [
 				languages: ['rust', 'wasm'],
 				status: 'ready',
 				repo: github('blake3')
-			}
-		]
-	},
-	{
-		name: 'native and data',
-		blurb:
-			"System tools in Rust: set up and deploy to Linux machines, and an embeddable Postgres-compatible engine that makes tests fast today and aims to go places the elephant can't fit.",
-		pieces: [
-			{
-				name: 'zap',
-				tagline:
-					'convergent machine-state management: set up and ship to Linux machines from TypeScript',
-				languages: ['ts', 'rust'],
-				status: 'early',
-				site: 'https://zap.fuz.dev/',
-				repo: github('zap')
-			},
-			{
-				name: 'pglet',
-				tagline: 'small embeddable Postgres-compatible engine, native and WASM',
-				languages: ['rust'],
-				status: 'early',
-				repo: github('pglet')
 			}
 		]
 	}
