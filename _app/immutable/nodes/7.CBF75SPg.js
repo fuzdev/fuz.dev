@@ -39,7 +39,7 @@ import{B as e,C as t,G as n,J as r,K as i,L as a,P as o,T as s,Y as c,s as l}fro
 			from established libraries, so I am recommending <a href="https://github.com/fuzdev/fuz_schema#when-not-to-use-it">against adopting</a> fuz_schema unless the rest of the Fuz stack appeals to you, but I do defend the merits of this
 			library existing - it can be used as a reference with no strings attached to help other
 			libraries achieve better performance, and it makes Fuz's projects faster and smaller. Some
-			concrete numbers:</p> <ul><li><a href="https://github.com/fuzdev/svelte-docinfo">svelte-docinfo</a>'s analysis output,
+			concrete numbers beyond the <a href="https://schema.fuz.dev/docs/benchmarks">benchmarks</a>:</p> <ul><li><a href="https://github.com/fuzdev/svelte-docinfo">svelte-docinfo</a>'s analysis output,
 				from Valibot: 3839 to 3068 bytes (0.80), 2.9x faster</li> <li><a href="https://github.com/fuzdev/fuz_util">fuz_util</a>'s <code>package.json</code>, from
 				Zod: 24696 to 2281 bytes (0.09), 4.7x faster</li></ul> <p>Issues and discussions are open on the <a href="https://github.com/fuzdev/fuz_schema">GitHub repo</a>, and feedback and feature
 			requests are welcome.</p></section>`);function m(s,m){i(m,!0),d(s,{get post(){return f},children:(n,i)=>{var s=p(),d=e(a(s),2),f=e(a(d)),m=e(f,2);r(3),c(d),r(10),c(s),o((e,t)=>{l(f,`href`,e),l(m,`href`,t)},[()=>u(`/stack`),()=>u(`/blog/1-fuz-is-a-free-software-stack-for-human-agency`)]),t(n,s)},$$slots:{default:!0}}),n()}export{m as component};
