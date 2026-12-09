@@ -1,8 +1,8 @@
 import{G as e,I as t,J as n,N as r,S as i,W as a,o,q as s,w as c,z as l}from"../chunks/Xfk3IXVZ.js";import{n as u}from"../chunks/bjSnOXRD.js";import"../chunks/D7c1z9pr.js";import{t as d}from"../chunks/BfoOvLo-.js";var f={title:`Claude and I pushed Valibot's design further on size, startup, memory, and speed with fuz_schema`,date_published:`2026-12-09T17:13:55.043Z`,date_modified:`2026-12-09T17:13:55.043Z`,summary:`announcing fuz_schema`,tags:[`announcement`,`fuz_schema`,`performance`]},p=c(`<section><p><a href="https://schema.fuz.dev/">fuz_schema</a> is a JS library for validating and parsing
 			data, in the lineage of <a href="https://valibot.dev/">Valibot</a>, <a href="https://zod.dev/">Zod</a>, <a href="https://sinclairzx81.github.io/typebox/">TypeBox</a>, and others, that's designed for
-			optimal performance characteristics across the board - speed and size, as well as startup time
-			and memory usage. I started the project because I liked Valibot's tree-shakeable design, where
-			your bundle includes only what you use, but my impression was that Valibot was leaving some <a href="https://github.com/fuzdev/fuz_schema#whats-different-from-valibot">performance on the table</a>. I also wanted a best-effort Rust twin. The results have validated the effort for me -
+			optimal performance characteristics - speed and size, as well as startup time and memory
+			usage. I started the project because I liked Valibot's tree-shakeable design, where your
+			bundle includes only what you use, but my impression was that Valibot was leaving some <a href="https://github.com/fuzdev/fuz_schema#whats-different-from-valibot">performance on the table</a>. I also wanted a best-effort Rust twin. The results have validated the effort for me -
 			fuz_schema's <a href="https://schema.fuz.dev/">performance</a> is near or better than popular
 			libraries in the measured categories (compiled vs AOT vs the default interpreted, comparing
 			like-for-like, with an asterisk on failed validations that don't read issues, and ahead of

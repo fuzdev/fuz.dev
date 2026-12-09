@@ -24,7 +24,7 @@
 		<link href="/_app/immutable/chunks/bjSnOXRD.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/C-U5txNK.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/RtLIG2Dq.js" rel="modulepreload">
-		<link href="/_app/immutable/entry/app.C3msWpY5.js" rel="modulepreload">
+		<link href="/_app/immutable/entry/app.CxxXPrbi.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/yC-HTqux.js" rel="modulepreload">
 		<link href="/_app/immutable/nodes/0.DK_eNqcJ.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/DK3Fl9T5.js" rel="modulepreload">
@@ -40,7 +40,7 @@
 		<link href="/_app/immutable/chunks/D-ppDyOa.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/Dc7CTBpy.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/jnpv16xG.js" rel="modulepreload">
-		<link href="/_app/immutable/nodes/7.qvMfE2Ev.js" rel="modulepreload">
+		<link href="/_app/immutable/nodes/7.Bt2njmIy.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/BfoOvLo-.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/AIHn5ly-.js" rel="modulepreload">
 		<!--12qhfyh--><!--[--><link rel="alternate" type="application/atom+xml" title="fuz.dev blog" href="https://www.fuz.dev/blog/feed.xml"/><!--]--><!----><!--4fa0a9--><!--[-1--><!--]--><!----><!--n1wqo0--><!--[0--><link rel="canonical" href="https://www.fuz.dev/blog/2-claude-and-i-pushed-valibots-design-further-on-size-startup-memory-and-speed-with-fuz-schema"/><!--]--><!----><title>Claude and I pushed Valibot's design further on size, startup, memory, and speed with fuz_schema</title>
@@ -52,9 +52,9 @@
 	<body data-sveltekit-preload-data="hover">
 		<div style="display: contents"><!--[--><!--[--><!--[0--><!--[--><!--[--><!--[0--><!--[--><main class="box width:100% px_xl2"><nav class="mt_xl3" style="--font_size: var(--font_size_lg);"><div class="breadcrumb  svelte-1k0skcb"><a href="/" class="svelte-1k0skcb"><!--[2-->🕸<!--]--></a><!--[--><!--[-1--><span class="separator svelte-1k0skcb"><!--[-1-->/<!--]--></span><!--]--><!--[0--><a href="/blog" class="svelte-1k0skcb">blog</a><!--]--><!--[-1--><span class="separator svelte-1k0skcb"><!--[-1-->/<!--]--></span><!--]--><!--[0--><a href="/blog/2-claude-and-i-pushed-valibots-design-further-on-size-startup-memory-and-speed-with-fuz-schema" class="selected svelte-1k0skcb">2-claude-and-i-pushed-valibots-design-further-on-size-startup-memory-and-speed-with-fuz-schema</a><!--]--><!--]--></div><!----></nav> <section class="box width:100%"><!--[--><!--[-1--><!--[--><div class="blog_post width_atmost_md"><!--[0--><article><header><h1 class="mt_xl5 mb_lg">Claude and I pushed Valibot's design further on size, startup, memory, and speed with fuz_schema</h1> <p class="mb_xl5"><!---->Dec 9, 2026<!--[-1--><!--]--><!----></p></header><!----> <!----> <section><p><a href="https://schema.fuz.dev/">fuz_schema</a> is a JS library for validating and parsing
 			data, in the lineage of <a href="https://valibot.dev/">Valibot</a>, <a href="https://zod.dev/">Zod</a>, <a href="https://sinclairzx81.github.io/typebox/">TypeBox</a>, and others, that's designed for
-			optimal performance characteristics across the board - speed and size, as well as startup time
-			and memory usage. I started the project because I liked Valibot's tree-shakeable design, where
-			your bundle includes only what you use, but my impression was that Valibot was leaving some <a href="https://github.com/fuzdev/fuz_schema#whats-different-from-valibot">performance on the table</a>. I also wanted a best-effort Rust twin. The results have validated the effort for me -
+			optimal performance characteristics - speed and size, as well as startup time and memory
+			usage. I started the project because I liked Valibot's tree-shakeable design, where your
+			bundle includes only what you use, but my impression was that Valibot was leaving some <a href="https://github.com/fuzdev/fuz_schema#whats-different-from-valibot">performance on the table</a>. I also wanted a best-effort Rust twin. The results have validated the effort for me -
 			fuz_schema's <a href="https://schema.fuz.dev/">performance</a> is near or better than popular
 			libraries in the measured categories (compiled vs AOT vs the default interpreted, comparing
 			like-for-like, with an asterisk on failed validations that don't read issues, and ahead of
@@ -98,16 +98,16 @@
 			
 			<script>
 				{
-					__sveltekit_1wkuvel = {
+					__sveltekit_j9lrz4 = {
 						base: "",
-						version: "feb017c27f9169674f5a46e267abc9e92fd9670f"
+						version: "d8eb64a1c1ac40964bd048124a2a7d3801df66dc"
 					};
 
 					const element = document.currentScript.parentElement;
 
 					import("/_app/immutable/entry/start.Cf67hz6d.js").then(async (kit) => {
-						kit.init(__sveltekit_1wkuvel);
-						const app = await import("/_app/immutable/entry/app.C3msWpY5.js");
+						kit.init(__sveltekit_j9lrz4);
+						const app = await import("/_app/immutable/entry/app.CxxXPrbi.js");
 						kit.start(app, element, {
 							node_ids: [0, 2, 7],
 							data: [null,null,null],
