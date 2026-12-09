@@ -23,6 +23,20 @@ export const feed: BlogFeed = {
 			date_modified: '2026-11-21T22:03:25.226Z',
 			summary: 'introducing fuz.dev',
 			tags: ['announcement']
+		},
+		{
+			id: 'https://www.fuz.dev/blog/2',
+			url: 'https://www.fuz.dev/blog/2-claude-and-i-pushed-valibots-design-further-on-size-startup-memory-and-speed-with-fuz-schema',
+			pathname:
+				'/blog/2-claude-and-i-pushed-valibots-design-further-on-size-startup-memory-and-speed-with-fuz-schema',
+			blog_post_id: 2,
+			slug: 'claude-and-i-pushed-valibots-design-further-on-size-startup-memory-and-speed-with-fuz-schema',
+			title:
+				"Claude and I pushed Valibot's design further on size, startup, memory, and speed with fuz_schema",
+			date_published: '2026-12-09T17:13:55.043Z',
+			date_modified: '2026-12-09T17:13:55.043Z',
+			summary: 'announcing fuz_schema',
+			tags: ['announcement', 'fuz_schema', 'performance']
 		}
 	]
 };

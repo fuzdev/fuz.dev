@@ -7,7 +7,7 @@
   <subtitle>writing about Fuz, a free software stack for human agency</subtitle>
   <link href="https://www.fuz.dev/blog" />
   <link href="https://www.fuz.dev/blog/feed.xml" rel="self" type="application/atom+xml" />
-  <updated>2026-11-21T22:03:25.226Z</updated>
+  <updated>2026-12-09T17:13:55.043Z</updated>
   <icon>https://www.fuz.dev/favicon.png</icon>
   <author>
     <name>Ryan Atkinson</name>
@@ -15,6 +15,16 @@
     <uri>https://www.ryanatkn.com/</uri>
   </author>
   
+  <entry>
+    <id>https://www.fuz.dev/blog/2</id>
+    <title>Claude and I pushed Valibot's design further on size, startup, memory, and speed with fuz_schema</title>
+    <link rel="alternate" href="https://www.fuz.dev/blog/2-claude-and-i-pushed-valibots-design-further-on-size-startup-memory-and-speed-with-fuz-schema" />
+    <published>2026-12-09T17:13:55.043Z</published>
+    <updated>2026-12-09T17:13:55.043Z</updated>
+    <summary>announcing fuz_schema</summary>
+    <category term="announcement" /><category term="fuz_schema" /><category term="performance" />
+  </entry>
+
   <entry>
     <id>https://www.fuz.dev/blog/1</id>
     <title>Fuz is a free software stack for human agency</title>
