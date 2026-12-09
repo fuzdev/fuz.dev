@@ -278,7 +278,7 @@ export const stack_layers: ReadonlyArray<StackLayer> = [
 	{
 		name: 'native and data',
 		blurb:
-			"System tools in Rust: set up and deploy to Linux machines, and an embeddable Postgres-compatible engine that makes tests fast today and aims to go places the elephant can't fit.",
+			'System tools in Rust: set up and deploy to Linux machines, and an embeddable Postgres-compatible engine for fast tests and more.',
 		pieces: [
 			{
 				name: 'zap',
@@ -291,7 +291,8 @@ export const stack_layers: ReadonlyArray<StackLayer> = [
 			},
 			{
 				name: 'pglet',
-				tagline: 'small embeddable Postgres-compatible engine, native and WASM',
+				tagline:
+					"vibecoded embeddable postgres for going places the elephant can't fit, and faster tests",
 				languages: ['rust'],
 				status: 'early',
 				repo: github('pglet')

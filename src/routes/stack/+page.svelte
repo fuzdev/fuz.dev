@@ -9,6 +9,7 @@
 	import { resolve } from '$app/paths';
 
 	import PageLinks from '../PageLinks.svelte';
+	import { stack_icons } from './stack_logos.ts';
 	import {
 		stack_layers,
 		foundation_groups,
@@ -38,33 +39,43 @@
 {/snippet}
 
 {#snippet piece_row(piece: StackPiece)}
+	{@const icon = stack_icons[piece.name]}
 	<li class="piece">
-		<div class="piece-head">
-			<!-- external sites; the resolve() rule targets internal nav -->
-			<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -->
-			<a class="piece-name" href={piece.site ?? piece.repo} rel="noopener">{piece.name}</a>
-			{@render badge(STACK_STATUSES[piece.status])}
-			{#each piece.languages as language (language)}
-				{@render badge(STACK_LANGUAGES[language])}
-			{/each}
-		</div>
-		<p class="piece-tagline text_80">
-			{piece.tagline}
-			{#if piece.site || piece.post}
-				<small class="text_50">
-					{#if piece.site}
-						·
-						<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -->
-						<a href={piece.repo} rel="noopener">repo</a>
-					{/if}
-					{#if piece.post}
-						·
-						<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -->
-						<a href={piece.post}>intro post</a>
-					{/if}
-				</small>
+		<div class="piece-icon" aria-hidden="true">
+			{#if typeof icon === 'string'}
+				{icon}
+			{:else if icon}
+				<Svg data={icon} size="var(--icon_size_md)" />
 			{/if}
-		</p>
+		</div>
+		<div class="piece-body">
+			<div class="piece-head">
+				<!-- external sites; the resolve() rule targets internal nav -->
+				<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -->
+				<a class="piece-name" href={piece.site ?? piece.repo} rel="noopener">{piece.name}</a>
+				{@render badge(STACK_STATUSES[piece.status])}
+				{#each piece.languages as language (language)}
+					{@render badge(STACK_LANGUAGES[language])}
+				{/each}
+			</div>
+			<p class="piece-tagline text_80">
+				{piece.tagline}
+				{#if piece.site || piece.post}
+					<small class="text_50">
+						{#if piece.site}
+							·
+							<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -->
+							<a href={piece.repo} rel="noopener">repo</a>
+						{/if}
+						{#if piece.post}
+							·
+							<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -->
+							<a href={piece.post}>intro post</a>
+						{/if}
+					</small>
+				{/if}
+			</p>
+		</div>
 	</li>
 {/snippet}
 
@@ -182,8 +193,25 @@
 		flex-direction: column;
 	}
 	.piece {
+		display: flex;
+		align-items: flex-start;
+		gap: var(--space_md);
 		padding: var(--space_sm) 0;
 		border-top: var(--border_width_1) var(--border_style) var(--border_color_20);
+	}
+	.piece-icon {
+		flex-shrink: 0;
+		width: var(--icon_size_md);
+		height: var(--icon_size_md);
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		font-size: calc(var(--icon_size_md) * 0.75);
+		line-height: 1;
+	}
+	.piece-body {
+		flex: 1;
+		min-width: 0;
 	}
 	.piece:last-child {
 		padding-bottom: 0;
