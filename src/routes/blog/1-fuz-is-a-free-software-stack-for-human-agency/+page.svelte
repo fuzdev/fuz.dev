@@ -11,7 +11,7 @@
 </script>
 
 <script lang="ts">
-	import { asset } from '$app/paths';
+	import { asset, resolve } from '$app/paths';
 	import BlogPost from '@fuzdev/fuz_blog/BlogPost.svelte';
 </script>
 
@@ -93,6 +93,17 @@
 			<li>
 				<strong><a href="https://ui.fuz.dev/">fuz_ui</a></strong> - Svelte component library and
 				frontend helpers
+			</li>
+			<li>
+				<strong><a href="https://schema.fuz.dev/">fuz_schema</a></strong> - performance-focused
+				schema library for JS, with a Rust side that validates JSON text
+				(<a
+					href={resolve(
+						'/blog/2-claude-and-i-pushed-valibots-design-further-on-size-startup-memory-and-speed-with-fuz-schema'
+					)}
+				>
+					announcement post
+				</a>)
 			</li>
 			<li>
 				<strong><a href="https://tsv.fuz.dev/">tsv</a></strong> - language toolchain for

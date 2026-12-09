@@ -11,11 +11,11 @@
 	const stack_path = resolve('/stack');
 </script>
 
-<!-- each card hides on its own page (and the blog card on its posts too) -->
+<!-- each card hides on its own page -->
 {#if pathname !== about_path}
 	<Card href={about_path} icon="🪶" align="end">about</Card>
 {/if}
-{#if pathname !== blog_path && !pathname.startsWith(blog_path + '/')}
+{#if pathname !== blog_path}
 	<Card href={blog_path} icon="🪧" align="end">blog</Card>
 {/if}
 {#if pathname !== stack_path}
