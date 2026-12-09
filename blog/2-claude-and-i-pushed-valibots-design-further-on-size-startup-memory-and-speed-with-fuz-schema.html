@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" href="/favicon.png" />
+		<link rel="icon" href="/logo.svg" sizes="any" type="image/svg+xml" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+		<script>
+			document.documentElement.classList.add(
+				((c) =>
+					c === 'dark' || (c !== 'light' && matchMedia('(prefers-color-scheme:dark)').matches)
+						? 'dark'
+						: 'light')(localStorage.getItem('fuz:color-scheme'))
+			);
+		</script>
+
+		<link href="/_app/immutable/entry/start.Cf67hz6d.js" rel="modulepreload">
+		<link href="/_app/immutable/entry/payload.DSmR2FwN.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/DclECHGd.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/DanjeKTi.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/Xfk3IXVZ.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/Bbkvzshl.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/bjSnOXRD.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/C-U5txNK.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/RtLIG2Dq.js" rel="modulepreload">
+		<link href="/_app/immutable/entry/app.BEsmU6iX.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/yC-HTqux.js" rel="modulepreload">
+		<link href="/_app/immutable/nodes/0.DK_eNqcJ.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/DK3Fl9T5.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/C1jNAkRh.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/BPn3ibtI.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/6UO5WrjR.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/BWEgxSvm.js" rel="modulepreload">
+		<link href="/_app/immutable/nodes/2.BtKIQixR.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/B5eGfdMv.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/D06bdMZC.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/D7c1z9pr.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/Dmj8YSDv.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/D-ppDyOa.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/Dc7CTBpy.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/jnpv16xG.js" rel="modulepreload">
+		<link href="/_app/immutable/nodes/7.qvMfE2Ev.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/BfoOvLo-.js" rel="modulepreload">
+		<link href="/_app/immutable/chunks/AIHn5ly-.js" rel="modulepreload">
+		<!--12qhfyh--><!--[--><link rel="alternate" type="application/atom+xml" title="fuz.dev blog" href="https://www.fuz.dev/blog/feed.xml"/><!--]--><!----><!--4fa0a9--><!--[-1--><!--]--><!----><!--n1wqo0--><!--[0--><link rel="canonical" href="https://www.fuz.dev/blog/2-claude-and-i-pushed-valibots-design-further-on-size-startup-memory-and-speed-with-fuz-schema"/><!--]--><!----><title>Claude and I pushed Valibot's design further on size, startup, memory, and speed with fuz_schema</title>
+		<link href="/_app/immutable/assets/0.DDxdw4Np.css" rel="stylesheet">
+		<link href="/_app/immutable/assets/logos.DfrCKcO9.css" rel="stylesheet">
+		<link href="/_app/immutable/assets/Breadcrumb.C59yMZ2n.css" rel="stylesheet">
+		<link href="/_app/immutable/assets/PageLinks.k0rL1tmv.css" rel="stylesheet">
+	</head>
+	<body data-sveltekit-preload-data="hover">
+		<div style="display: contents"><!--[--><!--[--><!--[0--><!--[--><!--[--><!--[0--><!--[--><main class="box width:100% px_xl2"><nav class="mt_xl3" style="--font_size: var(--font_size_lg);"><div class="breadcrumb  svelte-1k0skcb"><a href="/" class="svelte-1k0skcb"><!--[2-->🕸<!--]--></a><!--[--><!--[-1--><span class="separator svelte-1k0skcb"><!--[-1-->/<!--]--></span><!--]--><!--[0--><a href="/blog" class="svelte-1k0skcb">blog</a><!--]--><!--[-1--><span class="separator svelte-1k0skcb"><!--[-1-->/<!--]--></span><!--]--><!--[0--><a href="/blog/2-claude-and-i-pushed-valibots-design-further-on-size-startup-memory-and-speed-with-fuz-schema" class="selected svelte-1k0skcb">2-claude-and-i-pushed-valibots-design-further-on-size-startup-memory-and-speed-with-fuz-schema</a><!--]--><!--]--></div><!----></nav> <section class="box width:100%"><!--[--><!--[-1--><!--[--><div class="blog_post width_atmost_md"><!--[0--><article><header><h1 class="mt_xl5 mb_lg">Claude and I pushed Valibot's design further on size, startup, memory, and speed with fuz_schema</h1> <p class="mb_xl5"><!---->Dec 9, 2026<!--[-1--><!--]--><!----></p></header><!----> <!----> <section><p><a href="https://schema.fuz.dev/">fuz_schema</a> is a JS library for validating and parsing
+			data, in the lineage of <a href="https://valibot.dev/">Valibot</a>, <a href="https://zod.dev/">Zod</a>, <a href="https://sinclairzx81.github.io/typebox/">TypeBox</a>, and others, that's designed for
+			optimal performance characteristics across the board - speed and size, as well as startup time
+			and memory usage. I started the project because I liked Valibot's tree-shakeable design, where
+			your bundle includes only what you use, but my impression was that Valibot was leaving some <a href="https://github.com/fuzdev/fuz_schema#whats-different-from-valibot">performance on the table</a>. I also wanted a best-effort Rust twin. The results have validated the effort for me -
+			fuz_schema's <a href="https://schema.fuz.dev/">performance</a> is near or better than popular
+			libraries in the measured categories (compiled vs AOT vs the default interpreted, comparing
+			like-for-like, with an asterisk on failed validations that don't read issues, and ahead of
+			Valibot across the board), and it's licensed 0BSD, effectively public domain, so the learnings
+			can be taken without attribution.</p> <p>The title of this post gives credit where it's due. I've been developing the <a href="/stack">Fuz stack</a> in public full-time since 2019 as described in the <a href="/blog/1-fuz-is-a-free-software-stack-for-human-agency">intro post</a>, and
+			fuz_schema is one of the first that's fully AI-generated. The design seed came from Valibot's
+			API but its source code was not consulted, and Claude did the coding and measurement loops,
+			with guidance from me and using the <a href="https://docs.fuz.dev/skills/fuz-stack">fuz-stack skill</a>, which has my patterns and
+			preferences. Zod also deserves a lot of credit for being the progenitor inspiration, and
+			fuz_schema's choices beyond its prototype were guided by the behavior of Zod and Valibot, with
+			diverging calls made by me to balance various concerns.</p> <p>I started fuz_schema in October 2026 and I'm writing this announcement in December. I worked
+			on the repo for about half of that time, and concurrently with other projects, so I would
+			estimate less than two weeks of actual work. It came together fast. This is my third attempt
+			at a schema library - I tried to make one by hand years before Valibot was public, following
+			Zod's basic design, and another in 2024 experimenting with ChatGPT o1 and Claude Sonnet 3.5,
+			where I manually played the role of the agent harness. Neither attempt used Valibot's
+			top-level function pattern (I was fixated on fluent schema APIs for readability, despite using
+			top-level functions heavily elsewhere), and both were tedious and unfruitful. In contrast,
+			fuz_schema's proof of concept was assembled in a few days with far less effort from me, and
+			I'm now announcing it two months later with excellent results.</p> <p>fuz_schema is still early, and assuredly has <a href="https://github.com/fuzdev/fuz_schema#status">gaps</a> and bugs, but all of my 30+
+			repos have migrated to it from Zod and Valibot. It has a <a href="https://standardschema.dev/">Standard Schema</a> adapter, and it also has an
+			in-progress best-effort Rust implementation to support Fuz's native server library (which uses
+			Axum and is compatible with the JS twin, which uses Hono). The Rust version is still in
+			progress and can't support arbitrary JS refinements, but it should enable cross-language
+			guarantees to avoid a category of tricky bugs. I plan to experiment more with code generation
+			to better leverage a single source of truth, a quest I've been on since starting with
+			fullstack JS professionally in 2011.</p> <p>Like other Fuz projects, fuz_schema is 0BSD, so you can do whatever you wish with the code
+			without attribution. I think fuz_schema is an example of what I've been calling "blazeware",
+			AI-assisted codebases inspired by existing projects with better performance and
+			sometimes-different tradeoffs. Adopting blazeware carries new risks - beyond the obvious
+			supply chain attack surface and lack of battle-tested hardening, these projects build on the
+			hard-won coding and social labor performed by people, and may contribute to the fragmentation
+			of their communities. I would feel antisocial and irresponsible to encourage people to switch
+			from established libraries, so I am recommending <a href="https://github.com/fuzdev/fuz_schema#when-not-to-use-it">against adopting</a> fuz_schema unless the rest of the Fuz stack appeals to you, but I do defend the merits of this
+			library existing - it can be used as a reference with no strings attached to help other
+			libraries achieve better performance, and it makes Fuz's projects faster and smaller. Some
+			concrete numbers:</p> <ul><li><a href="https://github.com/fuzdev/svelte-docinfo">svelte-docinfo</a>'s analysis output,
+				from Valibot: 3839 to 3068 bytes (0.80), 2.9x faster</li> <li><a href="https://github.com/fuzdev/fuz_util">fuz_util</a>'s <code>package.json</code>, from
+				Zod: 24696 to 2281 bytes (0.09), 4.7x faster</li></ul> <p>Issues and discussions are open on the <a href="https://github.com/fuzdev/fuz_schema">GitHub repo</a>, and feedback and feature
+			requests are welcome.</p></section><!----> <!----> <!----></article><!--]--></div><!--]--><!--]--><!--]--><!----></section> <section class="box row_wrap gap_xl2 mt_xl5"><!--[0--><!----><a href="/about" class="card end link svelte-1gkpzoa"><!--[-1--><!--]--> <div class="content svelte-1gkpzoa"><!---->about<!----></div> <!--[0--><!--[0--><div class="icon svelte-1gkpzoa" aria-hidden="true"><!--[0-->🪶<!--]--></div><!--]--><!--]--><!----></a><!----><!--]--> <!--[-1--><!--]--> <!--[0--><!----><a href="/stack" class="card end link svelte-1gkpzoa"><!--[-1--><!--]--> <div class="content svelte-1gkpzoa"><!---->stack<!----></div> <!--[0--><!--[0--><div class="icon svelte-1gkpzoa" aria-hidden="true"><!--[0-->🕸<!--]--></div><!--]--><!--]--><!----></a><!----><!--]--> <!--[0--><!----><a href="/contributing" class="card end link svelte-1gkpzoa"><!--[-1--><!--]--> <div class="content svelte-1gkpzoa"><!---->contributing<!----></div> <!--[0--><!--[0--><div class="icon svelte-1gkpzoa" aria-hidden="true"><!--[0-->🌱<!--]--></div><!--]--><!--]--><!----></a><!----><!--]--><!----></section> <nav class="mt_xl3" style="--font_size: var(--font_size_lg);"><div class="breadcrumb  svelte-1k0skcb"><a href="/" class="svelte-1k0skcb"><!--[2-->🕸<!--]--></a><!--[--><!--[-1--><span class="separator svelte-1k0skcb"><!--[-1-->/<!--]--></span><!--]--><!--[0--><a href="/blog" class="svelte-1k0skcb">blog</a><!--]--><!--[-1--><span class="separator svelte-1k0skcb"><!--[-1-->/<!--]--></span><!--]--><!--[0--><a href="/blog/2-claude-and-i-pushed-valibots-design-further-on-size-startup-memory-and-speed-with-fuz-schema" class="selected svelte-1k0skcb">2-claude-and-i-pushed-valibots-design-further-on-size-startup-memory-and-speed-with-fuz-schema</a><!--]--><!--]--></div><!----></nav> <section class="mt_xl3 mb_xl9"><footer class="box  svelte-jrqc5k"><!----> <div class="logo box panel p_lg shadow_inset_xs svelte-jrqc5k"><!----> <!--[0--><a href="https://github.com/fuzdev/fuz.dev" rel="me" title="source code" class="svelte-jrqc5k"><!--[-1--><svg viewBox="0 0 1024 1024" aria-label="the GitHub logo, an octocat silhouette" class="svelte-1b36jzq" style="width: var(--icon_size_lg); height: var(--icon_size_lg); flex-shrink: 1;"><!--[-1--><!--]--><!--[0--><!--[--><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8C0 11.54 2.29 14.53 5.47 15.59C5.87 15.66 6.02 15.42 6.02 15.21C6.02 15.02 6.01 14.39 6.01 13.72C4 14.09 3.48 13.23 3.32 12.78C3.23 12.55 2.84 11.84 2.5 11.65C2.22 11.5 1.82 11.13 2.49 11.12C3.12 11.11 3.57 11.7 3.72 11.94C4.44 13.15 5.59 12.81 6.05 12.6C6.12 12.08 6.33 11.73 6.56 11.53C4.78 11.33 2.92 10.64 2.92 7.58C2.92 6.71 3.23 5.99 3.74 5.43C3.66 5.23 3.38 4.41 3.82 3.31C3.82 3.31 4.49 3.1 6.02 4.13C6.66 3.95 7.34 3.86 8.02 3.86C8.7 3.86 9.38 3.95 10.02 4.13C11.55 3.09 12.22 3.31 12.22 3.31C12.66 4.41 12.38 5.23 12.3 5.43C12.81 5.99 13.12 6.7 13.12 7.58C13.12 10.65 11.25 11.33 9.47 11.53C9.76 11.78 10.01 12.26 10.01 13.01C10.01 14.08 10 14.94 10 15.21C10 15.42 10.15 15.67 10.55 15.59C13.71 14.53 16 11.53 16 8C16 3.58 12.42 0 8 0Z" fill-rule="evenodd" clip-rule="evenodd" transform="scale(64)" class="svelte-1b36jzq"></path><!--]--><!--]--></svg><!--]--><!----></a><!--]--> <!----></div> <!--[0--><div class="root-url svelte-jrqc5k"><a href="https://www.fuz.dev/" class="svelte-jrqc5k">fuz.dev</a></div><!--]--></footer><!----></section></main><!--]--><!--]--><!--]--><!----><!----><!--]--><!--]--><!--]--><!----> <!--[-1--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_rbpwpd = {
+						base: "",
+						version: "c1c7da68c1c51b7282c1fb6a97587d9ff1f5c82b"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					import("/_app/immutable/entry/start.Cf67hz6d.js").then(async (kit) => {
+						kit.init(__sveltekit_rbpwpd);
+						const app = await import("/_app/immutable/entry/app.BEsmU6iX.js");
+						kit.start(app, element, {
+							node_ids: [0, 2, 7],
+							data: [null,null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+	</body>
+</html>
