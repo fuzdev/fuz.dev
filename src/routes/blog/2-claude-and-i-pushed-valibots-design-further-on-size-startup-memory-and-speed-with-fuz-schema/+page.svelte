@@ -84,7 +84,7 @@
 			fuz_schema unless the rest of the Fuz stack appeals to you, but I do defend the merits of this
 			library existing - it can be used as a reference with no strings attached to help other
 			libraries achieve better performance, and it makes Fuz's projects faster and smaller. Some
-			concrete numbers:
+			concrete numbers beyond the <a href="https://schema.fuz.dev/docs/benchmarks">benchmarks</a>:
 		</p>
 		<ul>
 			<li>
