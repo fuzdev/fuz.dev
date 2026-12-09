@@ -24,7 +24,7 @@
 		<link href="/_app/immutable/chunks/bjSnOXRD.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/C-U5txNK.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/8abPWbgI.js" rel="modulepreload">
-		<link href="/_app/immutable/entry/app.gQ40A_Fs.js" rel="modulepreload">
+		<link href="/_app/immutable/entry/app.C1TXmw_X.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/yC-HTqux.js" rel="modulepreload">
 		<link href="/_app/immutable/nodes/0.BzF5FU5y.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/DK3Fl9T5.js" rel="modulepreload">
@@ -40,7 +40,7 @@
 		<link href="/_app/immutable/chunks/DwpvtqWJ.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/bdg38wto.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/jnpv16xG.js" rel="modulepreload">
-		<link href="/_app/immutable/nodes/7.CBF75SPg.js" rel="modulepreload">
+		<link href="/_app/immutable/nodes/7.DAfCNNbG.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/CbUxgbhl.js" rel="modulepreload">
 		<link href="/_app/immutable/chunks/zhcNNLVO.js" rel="modulepreload">
 		<!--12qhfyh--><!--[--><link rel="alternate" type="application/atom+xml" title="fuz.dev blog" href="https://www.fuz.dev/blog/feed.xml"/><!--]--><!----><!--4fa0a9--><!--[-1--><!--]--><!----><!--n1wqo0--><!--[0--><link rel="canonical" href="https://www.fuz.dev/blog/2-claude-and-i-pushed-valibots-design-further-on-size-startup-memory-and-speed-with-fuz-schema"/><!--]--><!----><title>Claude and I pushed Valibot's design further on size, startup, memory, and speed with fuz_schema</title>
@@ -56,10 +56,10 @@
 			usage. I started the project because I liked Valibot's tree-shakeable design, where your
 			bundle includes only what you use, but my impression was that Valibot was leaving some <a href="https://github.com/fuzdev/fuz_schema#whats-different-from-valibot">performance on the table</a>. I also wanted a best-effort Rust twin. The results have validated the effort for me -
 			fuz_schema's <a href="https://schema.fuz.dev/">performance</a> is near or better than popular
-			libraries in the measured categories (compiled vs AOT vs the default interpreted, comparing
-			like-for-like, with an asterisk on failed validations that don't read issues, and ahead of
-			Valibot across the board), and it's licensed 0BSD, effectively public domain, so the learnings
-			can be taken without attribution.</p> <p>The title of this post gives credit where it's due. I've been developing the <a href="/stack">Fuz stack</a> in public full-time since 2019 as described in the <a href="/blog/1-fuz-is-a-free-software-stack-for-human-agency">intro post</a>, and
+			libraries in the measured categories (comparing like-for-like interpreted/compiled/AOT, with
+			an asterisk on failed validations that don't read issues), and ahead of Valibot across the
+			board. It's licensed 0BSD, effectively public domain, so the learnings can be taken without
+			attribution.</p> <p>The title of this post gives credit where it's due. I've been developing the <a href="/stack">Fuz stack</a> in public full-time since 2019 as described in the <a href="/blog/1-fuz-is-a-free-software-stack-for-human-agency">intro post</a>, and
 			fuz_schema is one of the first that's fully AI-generated. The design seed came from Valibot's
 			API but its source code was not consulted, and Claude did the coding and measurement loops,
 			with guidance from me and using the <a href="https://docs.fuz.dev/skills/fuz-stack">fuz-stack skill</a>, which has my patterns and
@@ -98,16 +98,16 @@
 			
 			<script>
 				{
-					__sveltekit_iz6lfr = {
+					__sveltekit_15jnj2z = {
 						base: "",
-						version: "751a52f2c5bea6e40b26fd29b4aa6d5ee795aead"
+						version: "015245d23990bd3bb232a9a718f1d2030e9213f5"
 					};
 
 					const element = document.currentScript.parentElement;
 
 					import("/_app/immutable/entry/start.ZQTBm2md.js").then(async (kit) => {
-						kit.init(__sveltekit_iz6lfr);
-						const app = await import("/_app/immutable/entry/app.gQ40A_Fs.js");
+						kit.init(__sveltekit_15jnj2z);
+						const app = await import("/_app/immutable/entry/app.C1TXmw_X.js");
 						kit.start(app, element, {
 							node_ids: [0, 2, 7],
 							data: [null,null,null],

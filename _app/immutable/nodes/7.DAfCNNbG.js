@@ -4,10 +4,10 @@ import{B as e,C as t,G as n,J as r,K as i,L as a,P as o,T as s,Y as c,s as l}fro
 			usage. I started the project because I liked Valibot's tree-shakeable design, where your
 			bundle includes only what you use, but my impression was that Valibot was leaving some <a href="https://github.com/fuzdev/fuz_schema#whats-different-from-valibot">performance on the table</a>. I also wanted a best-effort Rust twin. The results have validated the effort for me -
 			fuz_schema's <a href="https://schema.fuz.dev/">performance</a> is near or better than popular
-			libraries in the measured categories (compiled vs AOT vs the default interpreted, comparing
-			like-for-like, with an asterisk on failed validations that don't read issues, and ahead of
-			Valibot across the board), and it's licensed 0BSD, effectively public domain, so the learnings
-			can be taken without attribution.</p> <p>The title of this post gives credit where it's due. I've been developing the <a>Fuz stack</a> in public full-time since 2019 as described in the <a>intro post</a>, and
+			libraries in the measured categories (comparing like-for-like interpreted/compiled/AOT, with
+			an asterisk on failed validations that don't read issues), and ahead of Valibot across the
+			board. It's licensed 0BSD, effectively public domain, so the learnings can be taken without
+			attribution.</p> <p>The title of this post gives credit where it's due. I've been developing the <a>Fuz stack</a> in public full-time since 2019 as described in the <a>intro post</a>, and
 			fuz_schema is one of the first that's fully AI-generated. The design seed came from Valibot's
 			API but its source code was not consulted, and Claude did the coding and measurement loops,
 			with guidance from me and using the <a href="https://docs.fuz.dev/skills/fuz-stack">fuz-stack skill</a>, which has my patterns and
