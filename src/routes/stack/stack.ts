@@ -143,7 +143,7 @@ export const stack_layers: ReadonlyArray<StackLayer> = [
 		pieces: [
 			{
 				name: 'fuz',
-				tagline: "the fuz CLI, fuzd daemon, and the Rust crates beneath the stack's servers",
+				tagline: "the fuz CLI, fuzd daemon, and Rust crates beneath the Fuz stack's servers",
 				languages: ['rust'],
 				status: 'early',
 				repo: github('fuz')

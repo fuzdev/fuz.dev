@@ -9,7 +9,7 @@
 	import { resolve } from '$app/paths';
 
 	import PageLinks from '../PageLinks.svelte';
-	import { stack_icons } from './stack_logos.ts';
+	import { stack_icons, to_stack_color_class } from './stack_logos.ts';
 	import {
 		stack_layers,
 		foundation_groups,
@@ -52,7 +52,13 @@
 			<div class="piece-head">
 				<!-- external sites; the resolve() rule targets internal nav -->
 				<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -->
-				<a class="piece-name" href={piece.site ?? piece.repo} rel="noopener">{piece.name}</a>
+				<a
+					class={['piece-name', to_stack_color_class(piece.name)]}
+					href={piece.site ?? piece.repo}
+					rel="noopener"
+				>
+					{piece.name}
+				</a>
 				{@render badge(STACK_STATUSES[piece.status])}
 				{#each piece.languages as language (language)}
 					{@render badge(STACK_LANGUAGES[language])}

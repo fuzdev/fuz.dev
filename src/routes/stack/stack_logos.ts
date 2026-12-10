@@ -1,12 +1,14 @@
 /**
- * Icons for the `/stack` page's pieces: fuz_ui's logos, and a glyph for
- * pieces without one. Kept out of `stack.ts` so the org profile's
- * gen, which imports that data, doesn't pull in the svg data.
+ * Icons and name colors for the `/stack` page's pieces: fuz_ui's logos, and
+ * a glyph for pieces without one, and the color each project has in fuz_ui's
+ * `ProjectLinks`. Kept out of `stack.ts` so the org profile's gen, which
+ * imports that data, doesn't pull in the svg data.
  *
  * @module
  */
 
 import type { SvgData } from '@fuzdev/fuz_ui/svg.ts';
+import { project_items } from '@fuzdev/fuz_ui/projects.ts';
 import {
 	logo_docs_fuz_dev,
 	logo_fuz,
@@ -59,3 +61,20 @@ export const stack_icons: Readonly<Record<string, SvgData | string>> = {
 	fuz_schema: logo_fuz_schema,
 	blake3: '#️⃣'
 };
+
+/** Pieces named apart from their fuz_ui project item, by `StackPiece.name`. */
+const PROJECT_ITEM_NAMES: Readonly<Record<string, string>> = {
+	'tsv-format': 'tsv',
+	'fuz-stack': 'docs.fuz.dev'
+};
+
+const project_color_classes: ReadonlyMap<string, string> = new Map(
+	project_items.map((item) => [item.name, item.color_class])
+);
+
+/**
+ * A piece's color class from fuz_ui's `project_items`, for its name's link
+ * text, or `undefined` for a piece fuz_ui doesn't list.
+ */
+export const to_stack_color_class = (name: string): string | undefined =>
+	project_color_classes.get(PROJECT_ITEM_NAMES[name] ?? name);
