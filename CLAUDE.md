@@ -65,7 +65,9 @@ src/
     ├── contributing/+page.svelte
     └── stack/
         ├── +page.svelte      # the layered view of the stack, from apps down to foundations
-        └── stack.ts          # its data: layers of pieces (tagline, languages, status, links) and foundation groups
+        ├── stack.ts          # its data: layers of pieces (tagline, languages, status, links) and foundation groups
+        ├── stack.gen.json.ts # writes the data as stack.json
+        └── stack.json        # the data as JSON, which docs.fuz.dev's stack_snapshot task reads
 ```
 
 ### SvelteKit configuration

@@ -7,7 +7,8 @@
  *
  * The fuzdev org profile on GitHub is generated from this same data (the
  * `.github` repo's `profile/README.gen.md.ts`), so regenerate it after editing
- * here.
+ * here. `stack.gen.json.ts` writes it as `stack.json`, which other repos read
+ * as data, and `gro gen --check` fails when that file has drifted.
  *
  * @module
  */
