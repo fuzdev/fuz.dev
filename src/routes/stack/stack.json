@@ -226,7 +226,7 @@
 			"pieces": [
 				{
 					"name": "zap",
-					"tagline": "convergent machine-state management: set up and ship to Linux machines from TypeScript",
+					"tagline": "convergent machine-state management in Rust: set up and ship to Linux machines from sandboxed TypeScript configs",
 					"languages": [
 						"ts",
 						"rust"

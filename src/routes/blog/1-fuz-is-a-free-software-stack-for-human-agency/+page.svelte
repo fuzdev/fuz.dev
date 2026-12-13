@@ -126,7 +126,7 @@
 			</li>
 			<li>
 				<strong><a href="https://zap.fuz.dev/">zap</a></strong> - convergent machine-state
-				management: set up and ship to Linux machines from TypeScript
+				management in Rust: set up and ship to Linux machines from sandboxed TypeScript configs
 			</li>
 			<li>
 				<strong>

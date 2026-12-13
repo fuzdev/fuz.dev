@@ -286,7 +286,7 @@ export const stack_layers: ReadonlyArray<StackLayer> = [
 			{
 				name: 'zap',
 				tagline:
-					'convergent machine-state management: set up and ship to Linux machines from TypeScript',
+					'convergent machine-state management in Rust: set up and ship to Linux machines from sandboxed TypeScript configs',
 				languages: ['ts', 'rust'],
 				status: 'early',
 				site: 'https://zap.fuz.dev/',
