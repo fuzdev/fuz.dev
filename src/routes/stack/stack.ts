@@ -5,10 +5,12 @@
  * and edit in one place. Each piece carries its tagline, implementation
  * languages, and status, which the route renders as a row with tinted badges.
  *
- * The fuzdev org profile on GitHub is generated from this same data (the
- * `.github` repo's `profile/README.gen.md.ts`), so regenerate it after editing
- * here. `stack.gen.json.ts` writes it as `stack.json`, which other repos read
- * as data, and `gro gen --check` fails when that file has drifted.
+ * The fuzdev org profile on GitHub is generated from this same data: the
+ * `.github` repo's `profile/README.gen.md.ts` imports this module as
+ * `fuz.dev/stack.ts`, the name `package.json` `exports` gives it, so
+ * regenerate the profile after editing here. `stack.gen.json.ts` writes the
+ * data as `stack.json`, which other repos read as data, and `gro gen --check`
+ * fails when that file has drifted.
  *
  * @module
  */

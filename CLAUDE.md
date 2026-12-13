@@ -39,7 +39,15 @@ fuz.dev is a **static site**:
 - Prerendered with `@sveltejs/adapter-static`
 - Dark/light theme with persistence
 - A few hand-written pages plus a fuz_blog blog — no docs system yet (the docs
-  hub is planned); `src/lib/` only re-exports fuz_blog's tasks
+  hub is planned); there's no `src/lib/`, and the blog's post tasks live in
+  `src/routes/`
+- One module is importable by name: `package.json` `exports` maps
+  `fuz.dev/stack.ts` to `src/routes/stack/stack.ts`, which the `.github` repo
+  imports through a `file:` dependency on this checkout to generate the org
+  profile, so moving or renaming `stack.ts` means updating `exports` too.
+  gro loads it outside SvelteKit, granted nothing, so it imports no
+  `$app`/`$lib` alias and no gro host module; a package it imports resolves
+  from this checkout's own `node_modules`
 - No authentication, database, or dynamic server-side content
 
 ## Architecture

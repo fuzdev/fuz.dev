@@ -56,6 +56,9 @@
   "files": [
     "dist"
   ],
+  "exports": {
+    "./stack.ts": "./src/routes/stack/stack.ts"
+  },
   "dependencies": {
     "svelte-docinfo": "^0.21.0"
   }
