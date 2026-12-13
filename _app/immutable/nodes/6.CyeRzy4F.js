@@ -43,7 +43,7 @@ import{B as e,C as t,G as n,J as r,K as i,L as a,P as o,T as s,Y as c,s as l}fro
 				postgres for going places the elephant can't fit, and faster tests; today it runs fuz_app's
 				db tests several times faster than PostgreSQL and PGlite, but it's not an alternative to
 				them</li> <li><strong><a href="https://zap.fuz.dev/">zap</a></strong> - convergent machine-state
-				management: set up and ship to Linux machines from TypeScript</li> <li><strong><a href="https://github.com/fuzdev/docs.fuz.dev/tree/main/skills/fuz-stack">fuz-stack</a></strong> - an <a href="https://agentskills.io/">agent skill</a> with the stack's coding conventions
+				management in Rust: set up and ship to Linux machines from sandboxed TypeScript configs</li> <li><strong><a href="https://github.com/fuzdev/docs.fuz.dev/tree/main/skills/fuz-stack">fuz-stack</a></strong> - an <a href="https://agentskills.io/">agent skill</a> with the stack's coding conventions
 				and patterns for TypeScript, Svelte, and Rust</li></ul> <p>As the stack has matured, I've started building apps and websites for end-users on it. Three
 			are public but not ready to use yet:</p> <ul><li><strong><a href="https://github.com/fuzdev/cord">cord</a></strong> - self-hosted voice,
 				video, chat, and forums for connection with your people</li> <li><strong><a href="https://github.com/fuzdev/zzz">zzz</a></strong> - software garage for power
