@@ -5,6 +5,7 @@
 	import Breadcrumb from '@fuzdev/fuz_ui/Breadcrumb.svelte';
 	import Svg from '@fuzdev/fuz_ui/Svg.svelte';
 	import { logo_fuz } from '@fuzdev/fuz_ui/logos.ts';
+	import { resolve } from '$app/paths';
 
 	import PageLinks from '../PageLinks.svelte';
 
@@ -26,7 +27,8 @@
 		<section class="panel p_lg shadow_inset_xs">
 			<p>
 				Fuz is a noncommercial project that stewards a collection of free software projects.
-				Everyone is welcome to participate.
+				Everyone is welcome to participate. For the story behind Fuz, read the
+				<a href={resolve('/blog/1-fuz-is-a-free-software-stack-for-human-agency')}>intro post</a>.
 			</p>
 			<p>Contributions to Fuz take many forms in public:</p>
 			<ul>

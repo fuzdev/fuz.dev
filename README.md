@@ -9,6 +9,8 @@ Today Fuz has a collection of libraries for making modern websites
 with TypeScript, CSS, Svelte, and SvelteKit,
 joined by native tools written in Rust - see [the stack](https://www.fuz.dev/stack).
 It's free software all the way down.
+For the story behind it, read the
+[intro post](https://www.fuz.dev/blog/1-fuz-is-a-free-software-stack-for-human-agency).
 
 Fuz has been built in public full-time since 2019.
 The project has one maintainer, no shareholders or profit motive,
