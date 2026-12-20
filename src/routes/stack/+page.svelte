@@ -5,11 +5,11 @@
 	import Breadcrumb from '@fuzdev/fuz_ui/Breadcrumb.svelte';
 	import Svg from '@fuzdev/fuz_ui/Svg.svelte';
 	import { logo_fuz } from '@fuzdev/fuz_ui/logos.ts';
+	import { stack_icons, to_stack_color_class } from '@fuzdev/fuz_ui/stack_logos.ts';
 	import { slugify } from '@fuzdev/fuz_util/path.ts';
 	import { resolve } from '$app/paths';
 
 	import PageLinks from '../PageLinks.svelte';
-	import { stack_icons, to_stack_color_class } from './stack_logos.ts';
 	import {
 		stack_layers,
 		foundation_groups,
