@@ -62,7 +62,7 @@ src/
 │   └── example.test.ts       # example test
 └── routes/
     ├── +layout.svelte        # root layout with fuz_css imports + site_context
-    ├── +layout.ts            # prerender: true, ssr: true
+    ├── +layout.ts            # prerender: true, ssr: true, csr: false
     ├── +page.svelte          # home page
     ├── style.css             # custom global styles
     ├── PageLinks.svelte      # about/blog/stack/contributing cards, minus the current page
@@ -80,8 +80,9 @@ src/
 
 ### SvelteKit configuration
 
-- `+layout.ts` exports `prerender = true` and `ssr = true` for full static
-  generation
+- `+layout.ts` exports `prerender = true`, `ssr = true`, and `csr = false` for
+  full static generation with no SvelteKit client bundle, so nothing on a page
+  can rely on hydration; `app.html`'s inline theme script still runs
 - SvelteKit config lives in `vite.config.ts` as the `sveltekit({...})` plugin
   options (there is no `svelte.config.js`): runes mode, the mdz and fuz_code
   preprocessors, root-absolute paths, the git commit as the app version, and a
