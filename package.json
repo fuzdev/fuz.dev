@@ -60,6 +60,6 @@
     "./stack.ts": "./src/routes/stack/stack.ts"
   },
   "dependencies": {
-    "svelte-docinfo": "^0.22.0"
+    "svelte-docinfo": "^0.24.0"
   }
 }
