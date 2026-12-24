@@ -29,7 +29,8 @@ Where to look:
   `src/lib/projects.ts` doesn't list it. Without them the row has no icon or
   color, and no check here fails
 - **Adding a blog post**: `gro task src/routes/post.task.ts "Title"` scaffolds
-  it, and `src/routes/update_post.task.ts` updates a post's `date_modified`
+  it, and `src/routes/update_post.task.ts` updates a post's `date_modified`.
+  The maintainer writes the posts: an agent scaffolds one and leaves the prose
 - **The blog's title, author, or feed metadata**: `src/routes/blogs.ts`
 
 `gro gen` writes `src/routes/stack/stack.json` from `stack.ts`, and
