@@ -287,6 +287,25 @@
 	],
 	"foundation_groups": [
 		{
+			"name": "protocols",
+			"items": [
+				"HTTP",
+				"WebSocket",
+				"WebRTC",
+				"JSON-RPC",
+				"MCP",
+				"Git",
+				"Postgres",
+				"email",
+				"RSS",
+				"Atom",
+				"JSON Feed",
+				"Atproto",
+				"ActivityPub"
+			],
+			"blurb": "Fuz participates in open networks instead of making its own. HTTP, WebSocket, WebRTC, JSON-RPC, Git, and Postgres work today, and the blogs publish Atom. Email, reading feeds, Atproto, ActivityPub, and MCP are planned."
+		},
+		{
 			"name": "languages and runtimes",
 			"items": [
 				"TypeScript",

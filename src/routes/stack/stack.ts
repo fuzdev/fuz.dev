@@ -343,8 +343,31 @@ export interface FoundationGroup {
 	blurb?: string;
 }
 
-/** Open technologies Fuz rests on, grouped compactly; none of these is Fuz's. */
+/**
+ * Open technologies Fuz builds on and protocols it speaks or plans to, grouped
+ * compactly; none of these is Fuz's. A group's blurb says which are planned.
+ */
 export const foundation_groups: ReadonlyArray<FoundationGroup> = [
+	{
+		name: 'protocols',
+		items: [
+			'HTTP',
+			'WebSocket',
+			'WebRTC',
+			'JSON-RPC',
+			'MCP',
+			'Git',
+			'Postgres',
+			'email',
+			'RSS',
+			'Atom',
+			'JSON Feed',
+			'Atproto',
+			'ActivityPub'
+		],
+		blurb:
+			'Fuz participates in open networks instead of making its own. HTTP, WebSocket, WebRTC, JSON-RPC, Git, and Postgres work today, and the blogs publish Atom. Email, reading feeds, Atproto, ActivityPub, and MCP are planned.'
+	},
 	{
 		name: 'languages and runtimes',
 		items: ['TypeScript', 'Node', 'V8', 'Rust', 'Cargo', 'WASM'],
