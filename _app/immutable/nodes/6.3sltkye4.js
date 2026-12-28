@@ -1,7 +1,7 @@
 import{B as e,C as t,G as n,J as r,K as i,L as a,P as o,T as s,Y as c,s as l}from"../chunks/CrzM8GpP.js";import{n as u,t as d}from"../chunks/bjSnOXRD.js";import"../chunks/D7c1z9pr.js";import{t as f}from"../chunks/CbUxgbhl.js";var p={title:`Fuz is a free software stack for human agency`,date_published:`2026-11-06T21:15:06.000Z`,date_modified:`2026-11-21T22:03:25.226Z`,summary:`introducing fuz.dev`,tags:[`announcement`]},m=s(`<section><p>Fuz (<a href="https://www.fuz.dev/">fuz.dev</a>) is a free and open source software stack that
 			I've been building full-time in public since 2019, to support simple, secure, and optimal
 			software for the web and native systems. It has libraries, dev tools, and infra designed for
-			self-hosters, devs, and people interested in making software who aren't devs. There's also
+			self-hosters, devs, and people interested in making software who aren't devs. There are also
 			some apps and websites on the way - these motivate everything else, but first I built the
 			foundations to age well. The purpose is human agency: I want software one can own, control,
 			extend, and swap out unburdened, with polished UX and technical excellence. Fuz has no
@@ -45,8 +45,8 @@ import{B as e,C as t,G as n,J as r,K as i,L as a,P as o,T as s,Y as c,s as l}fro
 				them</li> <li><strong><a href="https://zap.fuz.dev/">zap</a></strong> - convergent machine-state
 				management in Rust: set up and ship to Linux machines from sandboxed TypeScript configs</li> <li><strong><a href="https://github.com/fuzdev/docs.fuz.dev/tree/main/skills/fuz-stack">fuz-stack</a></strong> - an <a href="https://agentskills.io/">agent skill</a> with the stack's coding conventions
 				and patterns for TypeScript, Svelte, and Rust</li></ul> <p>As the stack has matured, I've started building apps and websites for end-users on it. Three
-			are public but not ready to use yet:</p> <ul><li><strong><a href="https://github.com/fuzdev/cord">cord</a></strong> - self-hosted voice,
-				video, chat, and forums for connection with your people</li> <li><strong><a href="https://github.com/fuzdev/zzz">zzz</a></strong> - software garage for power
+			are public but not ready to use yet:</p> <ul><li><strong><a href="https://cord.fuz.dev/">cord</a></strong> - self-hosted voice, video, chat,
+				and forums for connection with your people</li> <li><strong><a href="https://github.com/fuzdev/zzz">zzz</a></strong> - software garage for power
 				users and devs</li> <li><strong><a href="https://github.com/fuzdev/fuz_forge">fuz_forge</a></strong> -
 				personal-scale forge for self-hosting git repos, signed releases, and files</li></ul> <p>For the full picture including third-party software, see <a href="https://www.fuz.dev/stack">fuz.dev/stack</a>. The code is at <a href="https://github.com/fuzdev">github.com/fuzdev</a>, and licensed with the
 			public-domain-equivalent 0BSD.</p> <p>Here's my last 8 years of <a href="https://github.com/ryanatkn?tab=overview&amp;from=2019-12-01&amp;to=2019-12-31">public commits</a>, minus a project that was rewritten as <a href="https://app.fuz.dev/">fuz_app</a> and <a href="https://cord.fuz.dev/">Cord</a>, January 2020 to April 2024:</p> <img width="800" height="919" alt="a calendar heatmap of my public GitHub activity from 2019 to 2026, mostly in @fuzdev repos, with a row per year from November to November; it shows steady activity every year, getting denser and brighter through 2025 and 2026. A note says not pictured: a project rewritten as fuz_app and cord, Jan 2020 to Apr 2024"/> <h2>The AI elephant in the room</h2> <p>AI is reshaping the software world, and this project is driven by a person who uses AI with
