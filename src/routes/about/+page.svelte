@@ -51,10 +51,7 @@
 							<ul>
 								<li>no investors or shareholders</li>
 								<li>self-funded so far</li>
-								<li>
-									the plan is to fund it transparently with public
-									<a href="https://www.ryanatkn.com/funding">donations</a>
-								</li>
+								<li>the plan is to fund it transparently with public donations</li>
 							</ul>
 						</li>
 						<li>

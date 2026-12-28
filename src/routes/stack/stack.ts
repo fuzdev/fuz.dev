@@ -221,7 +221,7 @@ export const stack_layers: ReadonlyArray<StackLayer> = [
 	{
 		name: 'tooling',
 		blurb:
-			'Run tasks, parse and format in the terminal or editor, analyze code, and manage many repos, with an agent skill that teaches the conventions.',
+			'Run tasks, parse and format in the terminal or editor, analyze code, manage many repos, set up and deploy to Linux machines, and test on a small Postgres-compatible engine, with an agent skill that teaches the conventions.',
 		pieces: [
 			{
 				name: 'gro',
@@ -262,28 +262,6 @@ export const stack_layers: ReadonlyArray<StackLayer> = [
 				repo: github('fuz_repos')
 			},
 			{
-				name: 'fuz-stack',
-				tagline: 'the agent skill that teaches the conventions of the stack',
-				languages: [],
-				status: 'ready',
-				site: 'https://docs.fuz.dev/skills/fuz-stack',
-				repo: github('docs.fuz.dev')
-			},
-			{
-				name: 'corpora',
-				tagline: 'pinned snapshot of real-world code for language-tool gates and benchmarks',
-				languages: [],
-				status: 'ready',
-				repo: github('corpora')
-			}
-		]
-	},
-	{
-		name: 'native and data',
-		blurb:
-			'System tools in Rust: set up and deploy to Linux machines, and an embeddable Postgres-compatible engine for fast tests and more.',
-		pieces: [
-			{
 				name: 'zap',
 				tagline:
 					'convergent machine-state management in Rust: set up and ship to Linux machines from sandboxed TypeScript configs',
@@ -299,6 +277,21 @@ export const stack_layers: ReadonlyArray<StackLayer> = [
 				languages: ['rust'],
 				status: 'early',
 				repo: github('pglet')
+			},
+			{
+				name: 'fuz-stack',
+				tagline: 'the agent skill that teaches the conventions of the stack',
+				languages: [],
+				status: 'ready',
+				site: 'https://docs.fuz.dev/skills/fuz-stack',
+				repo: github('docs.fuz.dev')
+			},
+			{
+				name: 'corpora',
+				tagline: 'pinned snapshot of real-world code for language-tool gates and benchmarks',
+				languages: [],
+				status: 'ready',
+				repo: github('corpora')
 			}
 		]
 	},

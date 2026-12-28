@@ -32,9 +32,8 @@
 					<p>
 						Fuz has been built in public full-time since 2019. The project has
 						<a href="https://www.ryanatkn.com/">one maintainer</a>, no shareholders or profit
-						motive, and the plan is to fund it transparently with public
-						<a href="https://www.ryanatkn.com/funding">donations</a>. This website will eventually
-						have community spaces; for now see the
+						motive, and the plan is to fund it transparently with public donations. This website
+						will eventually have community spaces; for now see the
 						<a href={resolve('/contributing')}>contributing</a> page and
 						<a href={resolve('/blog/1-fuz-is-a-free-software-stack-for-human-agency')}>
 							intro post
