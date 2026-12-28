@@ -164,7 +164,8 @@
 			Here's my last 8 years of
 			<a href="https://github.com/ryanatkn?tab=overview&from=2019-12-01&to=2019-12-31">
 				public commits
-			</a>:
+			</a>, minus a project that was rewritten as <a href="https://app.fuz.dev/">fuz_app</a> and
+			<a href="https://cord.fuz.dev/">Cord</a>, January 2020 to April 2024:
 		</p>
 		<img
 			src={asset('blog/my-github-activity-2019-to-2026.webp')}
