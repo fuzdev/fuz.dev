@@ -21,7 +21,7 @@
 			Fuz (<a href="https://www.fuz.dev/">fuz.dev</a>) is a free and open source software stack that
 			I've been building full-time in public since 2019, to support simple, secure, and optimal
 			software for the web and native systems. It has libraries, dev tools, and infra designed for
-			self-hosters, devs, and people interested in making software who aren't devs. There's also
+			self-hosters, devs, and people interested in making software who aren't devs. There are also
 			some apps and websites on the way - these motivate everything else, but first I built the
 			foundations to age well. The purpose is human agency: I want software one can own, control,
 			extend, and swap out unburdened, with polished UX and technical excellence. Fuz has no
@@ -142,8 +142,8 @@
 		</p>
 		<ul>
 			<li>
-				<strong><a href="https://github.com/fuzdev/cord">cord</a></strong> - self-hosted voice,
-				video, chat, and forums for connection with your people
+				<strong><a href="https://cord.fuz.dev/">cord</a></strong> - self-hosted voice, video, chat,
+				and forums for connection with your people
 			</li>
 			<li>
 				<strong><a href="https://github.com/fuzdev/zzz">zzz</a></strong> - software garage for power

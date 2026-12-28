@@ -36,7 +36,7 @@
 				<div class="panel p_xl shadow_inset_top_xs shade_00">
 					<p>
 						Fuz is a free software stack for human agency - see
-						<a href={resolve('/stack')}>the stack</a> and
+						<a href={resolve('/stack')}>the stack</a> and the
 						<a href={resolve('/blog/1-fuz-is-a-free-software-stack-for-human-agency')}>
 							intro post
 						</a>.
