@@ -232,18 +232,12 @@ export const stack_layers: ReadonlyArray<StackLayer> = [
 			},
 			{
 				name: 'tsv',
-				tagline: 'precise language tools for TypeScript, JS, CSS, and Svelte: parser and formatter',
+				tagline:
+					'precise language tools for TypeScript, JS, CSS, and Svelte: parser, formatter, and VS Code extension',
 				languages: ['rust'],
 				status: 'ready',
 				site: 'https://tsv.fuz.dev/',
 				repo: github('tsv')
-			},
-			{
-				name: 'tsv-format',
-				tagline: 'VS Code extension: format on save, powered by tsv',
-				languages: ['wasm', 'ts'],
-				status: 'ready',
-				repo: github('vscode-extension-tsv-format')
 			},
 			{
 				name: 'svelte-docinfo',
