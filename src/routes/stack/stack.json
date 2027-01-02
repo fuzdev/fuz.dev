@@ -294,6 +294,7 @@
 			"items": [
 				"TypeScript",
 				"Node",
+				"Bun",
 				"V8",
 				"Rust",
 				"Cargo",
@@ -306,10 +307,19 @@
 			"items": [
 				"Svelte",
 				"SvelteKit",
+				"Vite",
 				"HTML",
 				"CSS",
 				"JS",
 				"Web APIs"
+			]
+		},
+		{
+			"name": "backend",
+			"items": [
+				"Hono",
+				"Axum",
+				"Tokio"
 			]
 		},
 		{

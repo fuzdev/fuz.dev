@@ -357,12 +357,16 @@ export const foundation_groups: ReadonlyArray<FoundationGroup> = [
 	},
 	{
 		name: 'languages and runtimes',
-		items: ['TypeScript', 'Node', 'V8', 'Rust', 'Cargo', 'WASM'],
+		items: ['TypeScript', 'Node', 'Bun', 'V8', 'Rust', 'Cargo', 'WASM'],
 		blurb: 'TypeScript on Node for the web side, Rust for native tools and WASM in the browser.'
 	},
 	{
 		name: 'frontend',
-		items: ['Svelte', 'SvelteKit', 'HTML', 'CSS', 'JS', 'Web APIs']
+		items: ['Svelte', 'SvelteKit', 'Vite', 'HTML', 'CSS', 'JS', 'Web APIs']
+	},
+	{
+		name: 'backend',
+		items: ['Hono', 'Axum', 'Tokio']
 	},
 	{
 		name: 'data',
